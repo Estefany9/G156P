@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registra tu carro</title>
+    <link rel="stylesheet" href="/static/css/styleRegistrar.css">
+    <script src="/static/js/appRegistrar.js"></script>
+</head>
+<body>
+        <h1>REGISTRA TU CARRO</h1>
+
+    <form method="post" action="/registrar_car">
+        <label for="">Modelo:  </label><input type="number" name="modelo"><br><br>
+        <label for="">Serie:  </label><input type="text" name="serie"><br><br>
+        <label for="">Marca: </label><input type="text" name="marca"><br><br>
+        <label for="">Color: </label><input type="text" name="color"><br><br>
+        <label for="">Valor: </label><input type="number" name="valor"><br><br>
+        <div id="button_registrar"><button>REGISTRAR</button></div>
+    </form>
+    <div id="link_home"> <a href="/"> Volver a inicio </a> </div>
+</body>
+</html>

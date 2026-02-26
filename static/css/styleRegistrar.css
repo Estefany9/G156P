@@ -1,0 +1,28 @@
+body {
+    background-image: url("/static/img/fondo_registrar.jpg");
+    background-size: cover;
+}
+h1{
+    text-align: center;
+    border-style: solid;
+    border-color: rgb(98, 0, 255);
+    -webkit-text-stroke: 0.5px rgb(98, 0, 255); /* grosor y color del contorno */
+    font-weight: bold;
+    
+}
+form {
+    text-align: center;
+    font-style: italic;
+    font-size: 17px;
+}
+button {
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 25px; /* 🔴 esto redondea las puntas */
+  border: none;
+  cursor: pointer;
+  background-color: #1e3a8a;
+  color: white;
+  transition: all 0.3s ease;
+}
